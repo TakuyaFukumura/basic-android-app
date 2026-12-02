@@ -1,8 +1,8 @@
 [versions]
-agp = "8.12.2"
+agp = "9.5.1"
 kotlin = "2.2.20"
 ksp = "2.3.12"
-coreKtx = "1.18.0"
+coreKtx = "1.19.1"
 junit = "4.13.2"
 kotlinxCoroutines = "1.11.0"
 junitVersion = "1.3.0"
@@ -13,7 +13,7 @@ activityCompose = "1.13.0"
 composeBom = "2025.08.01"
 room = "2.8.5"
 lifecycleViewmodel = "2.9.3"
-hilt = "2.57.1"
+hilt = "2.59.2"
 hiltNavigationCompose = "1.3.0"
 ktlintGradle = "14.2.0"
 ktlint = "1.7.1"
@@ -54,7 +54,6 @@ hilt-navigation-compose = { module = "androidx.hilt:hilt-navigation-compose", ve
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
